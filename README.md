@@ -1,60 +1,188 @@
-## Hello, I’m Walisson Portela ✌️
 
-Welcome to my GitHub profile! I am a Computer Engineering student with an emphasis on software development, aiming to become a Fullstack Developer. Here you will find my projects and contributions as I work towards becoming a well-rounded professional in the field.
+<div align="center">
 
-## About Me
+# 👋 Hi, I'm Walisson Portela
 
-- ⚙️ Computer Engineering student at the Federal University of Ceará - UFC
-- 💻 Fullstack Development Intern at the Municipal City Hall of Sobral
-- 🌱 Learning new software development solutions using Laravel and Bootstrap
-- 🔭 I enjoy creating visually appealing and functional experiences in every project
+### Full-Stack Developer | Computer Engineering | Software Development
 
-## My Skills
+Building scalable, intuitive and reliable digital solutions.
 
-#### FullStack Development
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/walissonportela/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:walissonportela36@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/walissonportela)
 
-<div style="display: flex; justify-content: space-around; flex-wrap: wrap; gap: 20px;">
-  <img alt="HTML" height="50" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg">
-  <img alt="CSS" height="50" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-  <img alt="JavaScript" height="50" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img alt="Bootstrap" height="50" width="50" src="https://github.com/devicons/devicon/blob/master/icons/bootstrap/bootstrap-original.svg">
-  <img alt="PHP" height="50" width="50" src="https://github.com/devicons/devicon/blob/master/icons/php/php-original.svg">
-  <img alt="Laravel" height="50" width="50" src="https://github.com/devicons/devicon/blob/master/icons/laravel/laravel-original.svg">
+![Profile Views](https://komarev.com/ghpvc/?username=walissonportela&color=2563eb&style=flat-square&label=PROFILE+VIEWS)
+
 </div>
 
-#### Databases
+---
 
-<div style="display: flex; justify-content: space-around; flex-wrap: wrap; gap: 20px; margin-top: 10px;">
-  <img alt="MySQL" src="https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white">
-  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white">
+## 👨‍💻 About Me
+
+I'm a Full-Stack Developer with an academic background in Computer Engineering at the Federal University of Ceará (UFC), Brazil.
+
+I have experience in web development, software architecture, relational databases, RESTful APIs and geospatial applications. My main focus is building functional, maintainable and user-centered software solutions, combining front-end and back-end development.
+
+- 🎓 Computer Engineering at the Federal University of Ceará (UFC).
+- 🏛️ Full-Stack development experience at the City Hall of Sobral.
+- 🗺️ Creator and developer of **Sobral em Mapas**, a municipal WebGIS platform.
+- 📚 Final undergraduate thesis successfully defended and approved.
+- 🚀 Interested in software engineering, system architecture and modern web technologies.
+- 💼 Open to Full-Stack and Software Development opportunities.
+- 📍 Based in Sobral, Ceará, Brazil.
+
+---
+
+## 🛠️ Technical Skills
+
+### Front-End Development
+
+![HTML5](https://img.shields.io/badge/HTML5-161B22?style=for-the-badge&logo=html5&logoColor=E34F26)
+![CSS3](https://img.shields.io/badge/CSS3-161B22?style=for-the-badge&logo=css&logoColor=1572B6)
+![JavaScript](https://img.shields.io/badge/JavaScript-161B22?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![React](https://img.shields.io/badge/React-161B22?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-161B22?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-161B22?style=for-the-badge&logo=bootstrap&logoColor=7952B3)
+![Vite](https://img.shields.io/badge/Vite-161B22?style=for-the-badge&logo=vite&logoColor=646CFF)
+![Axios](https://img.shields.io/badge/Axios-161B22?style=for-the-badge&logo=axios&logoColor=5A29E4)
+
+### Back-End Development
+
+![PHP](https://img.shields.io/badge/PHP-161B22?style=for-the-badge&logo=php&logoColor=777BB4)
+![Laravel](https://img.shields.io/badge/Laravel-161B22?style=for-the-badge&logo=laravel&logoColor=FF2D20)
+![REST API](https://img.shields.io/badge/REST_API-161B22?style=for-the-badge&logo=fastapi&logoColor=009688)
+![Laravel Sanctum](https://img.shields.io/badge/Laravel_Sanctum-161B22?style=for-the-badge&logo=laravel&logoColor=FF2D20)
+![JSON](https://img.shields.io/badge/JSON-161B22?style=for-the-badge&logo=json&logoColor=FFFFFF)
+![Apache](https://img.shields.io/badge/Apache-161B22?style=for-the-badge&logo=apache&logoColor=D22128)
+
+### Databases
+
+![MySQL](https://img.shields.io/badge/MySQL-161B22?style=for-the-badge&logo=mysql&logoColor=4479A1)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-161B22?style=for-the-badge&logo=postgresql&logoColor=4169E1)
+![SQL](https://img.shields.io/badge/SQL-161B22?style=for-the-badge&logo=databricks&logoColor=FFFFFF)
+![phpMyAdmin](https://img.shields.io/badge/phpMyAdmin-161B22?style=for-the-badge&logo=phpmyadmin&logoColor=6C78AF)
+
+### DevOps & Cloud
+
+![Docker](https://img.shields.io/badge/Docker-161B22?style=for-the-badge&logo=docker&logoColor=2496ED)
+![Docker Compose](https://img.shields.io/badge/Docker_Compose-161B22?style=for-the-badge&logo=docker&logoColor=2496ED)
+![Vercel](https://img.shields.io/badge/Vercel-161B22?style=for-the-badge&logo=vercel&logoColor=FFFFFF)
+![Railway](https://img.shields.io/badge/Railway-161B22?style=for-the-badge&logo=railway&logoColor=FFFFFF)
+![Git](https://img.shields.io/badge/Git-161B22?style=for-the-badge&logo=git&logoColor=F05032)
+![GitHub](https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=FFFFFF)
+
+### GIS & Geospatial Technologies
+
+![Leaflet](https://img.shields.io/badge/Leaflet-161B22?style=for-the-badge&logo=leaflet&logoColor=199900)
+![GeoJSON](https://img.shields.io/badge/GeoJSON-161B22?style=for-the-badge&logo=json&logoColor=00D084)
+![GeoServer](https://img.shields.io/badge/GeoServer-161B22?style=for-the-badge&logoColor=FFFFFF)
+![QGIS](https://img.shields.io/badge/QGIS-161B22?style=for-the-badge&logo=qgis&logoColor=589632)
+![OpenStreetMap](https://img.shields.io/badge/OpenStreetMap-161B22?style=for-the-badge&logo=openstreetmap&logoColor=7EBC6F)
+![WMS](https://img.shields.io/badge/OGC_WMS-161B22?style=for-the-badge&logoColor=FFFFFF)
+
+### Design & Productivity
+
+![Figma](https://img.shields.io/badge/Figma-161B22?style=for-the-badge&logo=figma&logoColor=F24E1E)
+![VS Code](https://img.shields.io/badge/VS_Code-161B22?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC)
+![Notion](https://img.shields.io/badge/Notion-161B22?style=for-the-badge&logo=notion&logoColor=FFFFFF)
+![Trello](https://img.shields.io/badge/Trello-161B22?style=for-the-badge&logo=trello&logoColor=0052CC)
+![Jira](https://img.shields.io/badge/Jira-161B22?style=for-the-badge&logo=jira&logoColor=0052CC)
+![LaTeX](https://img.shields.io/badge/LaTeX-161B22?style=for-the-badge&logo=latex&logoColor=008080)
+
+---
+
+## 🧠 Software Engineering & Core Competencies
+
+| Area | Knowledge & Experience |
+| :--- | :--- |
+| **Software Architecture** | MVC, SPA, Client-Server, Decoupled Architecture |
+| **Web Development** | Responsive Design, Component-Based Development, Full-Stack Applications |
+| **API Development** | RESTful APIs, CRUD Operations, HTTP, JSON, External API Integration |
+| **Application Security** | Authentication, Authorization, Role-Based Access Control, CORS, Rate Limiting |
+| **Database Management** | Relational Modeling, SQL, Entity-Relationship Diagrams |
+| **DevOps** | Containerization, Local Development Environments, Cloud Deployment |
+| **Software Engineering** | Requirements Analysis, System Modeling, Technical Documentation, User Evaluation |
+| **UI/UX** | Interface Design, Prototyping, Usability, Responsive Interfaces |
+| **Geospatial Development** | WebGIS, Vector and Raster Data, GeoJSON, WMS, Interactive Maps |
+
+---
+
+## 🚀 Featured Project
+
+### 🗺️ Sobral em Mapas
+
+> Software Engineering Applied to the Development of a WebGIS Platform for Geospatial Data Management.
+
+A full-stack WebGIS platform designed to organize, manage and visualize municipal geospatial data, supporting territorial analysis and public administration in Sobral, Ceará, Brazil.
+
+Developed as my final undergraduate thesis in Computer Engineering at UFC.
+
+#### Key Features
+
+- Interactive maps and thematic layer management.
+- GeoJSON file upload, visualization and editing.
+- Interactive creation of geographic features.
+- Integration with external geospatial services.
+- Geographic search and measurement tools.
+- Map customization, printing and export.
+- Authentication and role-based access control.
+- Administrative management dashboard.
+- Docker-based development environment.
+- Decoupled front-end and back-end architecture.
+- Usability evaluation with 14 volunteer participants.
+
+#### Technology Stack
+
+![React](https://img.shields.io/badge/React-161B22?style=flat-square&logo=react&logoColor=61DAFB)
+![Laravel](https://img.shields.io/badge/Laravel-161B22?style=flat-square&logo=laravel&logoColor=FF2D20)
+![MySQL](https://img.shields.io/badge/MySQL-161B22?style=flat-square&logo=mysql&logoColor=4479A1)
+![Leaflet](https://img.shields.io/badge/Leaflet-161B22?style=flat-square&logo=leaflet&logoColor=199900)
+![Docker](https://img.shields.io/badge/Docker-161B22?style=flat-square&logo=docker&logoColor=2496ED)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-161B22?style=flat-square&logo=tailwindcss&logoColor=06B6D4)
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-2563EB?style=for-the-badge&logo=vercel&logoColor=white)](https://sobral-em-mapas.vercel.app/)
+[![Frontend](https://img.shields.io/badge/Frontend-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/walissonportela/sobral-em-mapas-frontend)
+[![Backend](https://img.shields.io/badge/Backend-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/walissonportela/sobral-em-mapas-backend)
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=walissonportela&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&rank_icon=github" alt="GitHub Stats"/>
+
+<img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=walissonportela&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" alt="Most Used Languages"/>
+
+<img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=walissonportela&bg_color=0D1117&color=58A6FF&line=2563EB&point=C9D1D9&area=true&hide_border=true" alt="Contribution Graph"/>
+
 </div>
 
-#### Tools & Technologies
+---
 
-<div style="display: flex; justify-content: space-around; flex-wrap: wrap; gap: 20px; margin-top: 10px;">
-  <img src="https://img.shields.io/badge/VSCode-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VSCode Badge">
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma Badge">
-  <img src="https://img.shields.io/badge/Trello-0052CC?style=for-the-badge&logo=trello&logoColor=white" alt="Trello Badge">
-  <img src="https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white" alt="Notion Badge">
-  <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=Jira&logoColor=white" alt="Jira Badge">
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git Badge">
-  <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Badge">
-</div>
+## 🎯 Professional Interests
 
-#### GitHub Stats
+- Full-Stack Software Development
+- Software Engineering & System Architecture
+- RESTful APIs & System Integration
+- Cloud Computing & DevOps
+- Geographic Information Systems
+- User Experience & Interface Design
+- Clean Code & Software Quality
 
-![walissonportela's Stats](https://github-readme-stats.vercel.app/api?username=walissonportela&theme=dark&show_icons=true&hide_border=true&count_private=true)
+---
 
-## Connect with Me
+<div align="center">
 
-<div style="display: flex; gap: 15px;">
-  <a href="https://www.linkedin.com/in/walissonportela/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge" />
-  </a>
-  <a href="mailto:walissonportela36@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail Badge" />
-  </a>
-  <a href="https://github.com/walissonportela" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Badge" />
-  </a>
+### 🤝 Let's Connect
+
+I'm open to professional opportunities, collaborations and projects that allow me to grow as a developer and create meaningful solutions.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/walissonportela/)
+[![Email](https://img.shields.io/badge/Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:walissonportela36@gmail.com)
+
+---
+
+<sub>Designed and maintained by Walisson Portela.</sub>
+
 </div>
