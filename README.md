@@ -3,9 +3,9 @@
 
 # 👋 Hi, I'm Walisson Portela
 
-### Full-Stack Developer | Computer Engineering | Software Development
+### Full-Stack Developer | Computer Engineering | Computer Vision Enthusiast
 
-Building scalable, intuitive and reliable digital solutions.
+Building reliable software and exploring intelligent solutions through computer vision.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/walissonportela/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:walissonportela36@gmail.com)
@@ -21,13 +21,14 @@ Building scalable, intuitive and reliable digital solutions.
 
 I'm a Full-Stack Developer with an academic background in Computer Engineering at the Federal University of Ceará (UFC), Brazil.
 
-I have experience in web development, software architecture, relational databases, RESTful APIs and geospatial applications. My main focus is building functional, maintainable and user-centered software solutions, combining front-end and back-end development.
+I have experience in web development, software architecture, relational databases, RESTful APIs and geospatial applications. My main focus is building functional, maintainable and user-centered software solutions, combining front-end and back-end development. I am also passionate about computer vision, digital image processing and the applications of artificial intelligence.
 
 - 🎓 Computer Engineering at the Federal University of Ceará (UFC).
 - 🏛️ Full-Stack development experience at the City Hall of Sobral.
 - 🗺️ Creator and developer of **Sobral em Mapas**, a municipal WebGIS platform.
 - 📚 Final undergraduate thesis successfully defended and approved.
-- 🚀 Interested in software engineering, system architecture and modern web technologies.
+- 👁️ Completed 60 hours of Computer Vision training through the Residência em TIC 43 program.
+- 🚀 Interested in software engineering, system architecture, computer vision and artificial intelligence.
 - 💼 Open to Full-Stack and Software Development opportunities.
 - 📍 Based in Sobral, Ceará, Brazil.
 
@@ -80,6 +81,16 @@ I have experience in web development, software architecture, relational database
 ![OpenStreetMap](https://img.shields.io/badge/OpenStreetMap-161B22?style=for-the-badge&logo=openstreetmap&logoColor=7EBC6F)
 ![WMS](https://img.shields.io/badge/OGC_WMS-161B22?style=for-the-badge&logoColor=FFFFFF)
 
+### Computer Vision & Image Processing
+
+![Python](https://img.shields.io/badge/Python-161B22?style=for-the-badge&logo=python&logoColor=3776AB)
+![NumPy](https://img.shields.io/badge/NumPy-161B22?style=for-the-badge&logo=numpy&logoColor=4DABCF)
+![SciPy](https://img.shields.io/badge/SciPy-161B22?style=for-the-badge&logo=scipy&logoColor=8CAAE6)
+![scikit-image](https://img.shields.io/badge/scikit--image-161B22?style=for-the-badge)
+![Pandas](https://img.shields.io/badge/Pandas-161B22?style=for-the-badge&logo=pandas&logoColor=FFFFFF)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-161B22?style=for-the-badge)
+![Google Colab](https://img.shields.io/badge/Google_Colab-161B22?style=for-the-badge&logo=googlecolab&logoColor=F9AB00)
+
 ### Design & Productivity
 
 ![Figma](https://img.shields.io/badge/Figma-161B22?style=for-the-badge&logo=figma&logoColor=F24E1E)
@@ -104,6 +115,8 @@ I have experience in web development, software architecture, relational database
 | **Software Engineering** | Requirements Analysis, System Modeling, Technical Documentation, User Evaluation |
 | **UI/UX** | Interface Design, Prototyping, Usability, Responsive Interfaces |
 | **Geospatial Development** | WebGIS, Vector and Raster Data, GeoJSON, WMS, Interactive Maps |
+| **Computer Vision** | Image Processing, Color Spaces, Filtering, Edge Detection, Segmentation, Morphological Operations, Feature Extraction |
+| **Artificial Intelligence (Foundations)** | Image Classification, Convolutional Neural Networks (CNNs), Object Detection |
 
 ---
 
@@ -146,6 +159,30 @@ Developed as my final undergraduate thesis in Computer Engineering at UFC.
 
 ---
 
+## 👁️ Computer Vision Training & Projects
+
+### Computer Vision Training — Residência em TIC 43
+
+Completed a 60-hour training program in Computer Vision (August–November 2026), including five practical activities in Python notebooks, with a final average grade of **9.73/10**.
+
+#### Knowledge & Practical Activities
+
+- Digital image representation, RGB, HSV and grayscale color spaces.
+- Image preprocessing, noise reduction, convolution and edge detection.
+- Adaptive thresholding, image segmentation and morphological operations.
+- Object identification, connected components and shape analysis.
+- Feature extraction, including area, perimeter, centroid and circularity.
+- Image descriptors, keypoints and feature matching.
+- Foundations of image classification, with an interest in CNNs, YOLO and Edge AI.
+
+#### Practical Highlight — Coin Segmentation & Analysis
+
+Implemented a computer vision pipeline in Python to segment, identify and count **24 coins** in a grayscale image, extracting geometric features for each detected object. The workflow combined adaptive thresholding, morphological operations, object labeling and feature extraction.
+
+**Tools:** Python, Google Colab, scikit-image, NumPy, SciPy, Matplotlib and Pandas.
+
+---
+
 ## 📊 GitHub Analytics
 
 <div align="center">
@@ -167,6 +204,9 @@ Developed as my final undergraduate thesis in Computer Engineering at UFC.
 - RESTful APIs & System Integration
 - Cloud Computing & DevOps
 - Geographic Information Systems
+- Computer Vision & Digital Image Processing
+- Artificial Intelligence, Deep Learning & Object Detection
+- Edge AI & Intelligent Systems
 - User Experience & Interface Design
 - Clean Code & Software Quality
 
@@ -176,7 +216,7 @@ Developed as my final undergraduate thesis in Computer Engineering at UFC.
 
 ### 🤝 Let's Connect
 
-I'm open to professional opportunities, collaborations and projects that allow me to grow as a developer and create meaningful solutions.
+I'm open to professional opportunities, collaborations and projects in software development, and I'm eager to continue exploring computer vision and artificial intelligence.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/walissonportela/)
 [![Email](https://img.shields.io/badge/Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:walissonportela36@gmail.com)
